@@ -9,7 +9,7 @@
 <img align="right" src="https://i.pinimg.com/originals/7d/5e/e7/7d5ee7e516e39e5edd2287e9478a269a.gif" width="280px"/>
 
 <p align="left">
-Estudante de Sistemas de Informação, apaixonada por tecnologia, desenvolvimento e criação de soluções funcionais e criativas. Atualmente estudo Java, SQL e desenvolvimento Full Stack, buscando constantemente aprimorar minhas habilidades e explorar novas tecnologias. Tenho grande interesse por interfaces modernas, organização de projetos e pela combinação entre estética e funcionalidade no desenvolvimento de software.
+Estudante de Sistemas de Informação, apaixonada por tecnologia, desenvolvimento e criação de soluções funcionais e criativas. Atualmente estudo Java, SQL e desenvolvimento, buscando constantemente aprimorar minhas habilidades e explorar novas tecnologias. Tenho grande interesse por interfaces modernas, organização de projetos e pela combinação entre estética e funcionalidade no desenvolvimento de software.
 </p>
 
 <br/>
